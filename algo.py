@@ -2,7 +2,7 @@ def find_average(numbers):
     total = 0
     count = 0
 
-    for i in range(len(numbers) + 1):
+    for i in range(len(numbers)):
         num = numbers[i]
         if num > 0:
             total =+ num
@@ -12,7 +12,7 @@ def find_average(numbers):
         return 0
     
     average = total / count
-    return avg
+    return average
 
 my_list = [10, -5, 20, 0, 30]
 result = find_average(my_list)
